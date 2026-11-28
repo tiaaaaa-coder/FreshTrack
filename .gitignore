@@ -1,6 +1,21 @@
+# Python
 backend/.venv/
-backend/.env
+.venv/
 __pycache__/
 *.py[cod]
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Frontend dependencies and build output
 frontend/node_modules/
 frontend/dist/
+
+# macOS metadata
+.DS_Store
+
+# Accidental local file; do not add it to the repository
+/frontend/src/DB_USER=postgres
