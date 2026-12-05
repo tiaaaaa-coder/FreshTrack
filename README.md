@@ -18,7 +18,7 @@ The React interface sends HTTP requests to the FastAPI backend. The backend vali
 
 ![FreshTrack pantry interface](freshtrack-pantry-evidence.png)
 
-Figure: FreshTrack pantry interface showing saved items.
+Figure 1. FreshTrack pantry interface showing saved items.
 
 The [architecture diagram](docs/design/fresh-track-architecture.png) and its [editable diagrams.net file](docs/design/fresh-track-architecture.drawio) show the planned system architecture. Some planned components in that diagram are not implemented in the current prototype yet.
 
@@ -76,7 +76,7 @@ The API is available at http://127.0.0.1:8000. Interactive API documentation is 
 In a second terminal, from the repository folder, start the frontend:
 
        cd frontend
-       npm install
+       npm ci
        npm run dev
 
 Open the local URL printed by Vite, usually http://localhost:5173.
