@@ -110,6 +110,9 @@ Open the local URL printed by Vite, usually http://localhost:5173.
 
 The current prototype uses a local PostgreSQL database and has no sign-in or cloud deployment. Recipe suggestions, photo classification, and notifications are not implemented. The project can be extended with those features after the current integration and reproducibility work.
 
+## Demo
+
+[Watch the Fresh Track pantry demo](https://github.com/tiaaaaa-coder/FreshTrack/issues/3#issuecomment-7463099621)
 ## Author
 
 Aisha Jameela Abdulkadir — Altınbaş University, Software Engineering Department
